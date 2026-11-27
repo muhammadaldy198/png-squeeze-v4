@@ -40,7 +40,7 @@ real-deflate feedback: split the 720 rows into 8 bands, try the other 4
 filters per band, re-measure the WHOLE stream with libdeflate L6, keep
 only strict improvements (max 2 passes). Result verified with libdeflate
 L9 before use (L6 mis-judges once in 8 practice instances). Gain:
-**+9,636 practice points** (766,371 → ~776,000).
+**+9,036 practice points** (766,465 → 775,501).
 
 **Pipeline kept from v1/v2** (proven): PNG decode, colour-type reduction
 (palette 3 orderings / grey / grey+alpha / RGB / RGBA / tRNS), filter
